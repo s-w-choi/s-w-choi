@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" width="100%" alt="Boyd Choi — Founder of Liana Labs, building PRIRO" />
+<img src="assets/banner.svg?v=2" width="100%" alt="Boyd Choi — Founder of Liana Labs, building PRIRO" />
 
 <a href="https://lianalabs.org"><img src="https://img.shields.io/badge/lianalabs.org-536F60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Liana Labs" /></a>
 <a href="https://priro.art"><img src="https://img.shields.io/badge/priro.art-23382E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PRIRO" /></a>
@@ -31,8 +31,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&hide_border=true&hide_rank=true&bg_color=faf8f1&title_color=23382e&icon_color=b8923d&text_color=3a4f42" height="180" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&hide_border=true&bg_color=faf8f1&title_color=23382e&text_color=3a4f42" height="180" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&hide_border=true&hide_rank=true&bg_color=faf8f1&title_color=23382e&icon_color=b8923d&text_color=3a4f42" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&hide_border=true&bg_color=faf8f1&title_color=23382e&text_color=3a4f42" height="165" />
 </div>
 
 ### 🐍 Contribution Snake
