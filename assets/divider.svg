@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="12" viewBox="0 0 800 12">
+  <defs>
+    <filter id="blur" x="-300%" y="-300%" width="700%" height="700%">
+      <feGaussianBlur stdDeviation="2.5"/>
+    </filter>
+  </defs>
+  <rect x="60" y="5.25" width="680" height="1.5" rx="0.75" fill="#30363d"/>
+  <circle cy="6" r="5" fill="#58a6ff" filter="url(#blur)">
+    <animate attributeName="cx" values="60;740;60" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#58a6ff;#2ea043;#a371f7;#58a6ff" dur="7s" repeatCount="indefinite"/>
+  </circle>
+  <circle cy="6" r="2" fill="#58a6ff">
+    <animate attributeName="cx" values="60;740;60" dur="7s" repeatCount="indefinite"/>
+    <animate attributeName="fill" values="#58a6ff;#2ea043;#a371f7;#58a6ff" dur="7s" repeatCount="indefinite"/>
+  </circle>
+</svg>

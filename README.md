@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:2ea043,100:a371f7&height=200&section=header&text=Boyd%20Choi&fontSize=58&fontColor=ffffff&desc=Founder%20of%20Liana%20Labs&descSize=20&descAlignY=72" width="100%" />
+<img src="assets/banner.svg" width="100%" alt="Boyd Choi — Founder of Liana Labs, building PRIRO" />
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=2EA043&center=true&vCenter=true&multiline=true&repeat=true&width=640&height=90&lines=Founder+of+Liana+Labs+%F0%9F%8C%BF;Shipping+websites%2C+apps+%26+automation;Building+PRIRO+%E2%80%94+recording+nature%2C+connecting+works)](https://git.io/typing-svg)
 
@@ -11,7 +11,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 👋 About
 
@@ -20,7 +22,9 @@
 - 🏥 Previously built DTx prescription platforms, voice AI chatbots, and metaverse servers
 - 🎓 Soongsil University, School of AI Convergence
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 🚀 Featured
 
@@ -34,7 +38,13 @@
 > *Recording nature, connecting works.* An archive where **terrariums, aquascapes, vivariums and paludariums** become living exhibitions.
 > Work feeds, curated exhibitions, mood-based discovery — available on the **App Store & Google Play**.
 
----
+<div align="center">
+  <img src="assets/marquee.svg" width="100%" alt="Recording nature · Connecting works · Websites · Apps · Automation · Liana Labs" />
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 🧰 Toolbox
 
@@ -42,7 +52,9 @@
   <img src="https://skillicons.dev/icons?i=ts,js,nextjs,nodejs,supabase,cloudflare,java,spring,git,githubactions&theme=dark&perline=10" alt="Tech stack" />
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 📊 GitHub Stats
 
@@ -64,7 +76,25 @@
   <img src="https://streak-stats.demolab.com?user=s-w-choi&hide_border=true&background=0D1117&ring=58A6FF&fire=2EA043&currStreakNum=C9D1D9&sideNums=C9D1D9&currStreakLabel=2EA043&sideLabels=58A6FF&dates=8B949E" alt="Streak stats" height="170" />
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
+
+### 🧊 3D Contribution
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-3d-contrib/profile-night-rainbow.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./profile-3d-contrib/profile-green-animate.svg" />
+  <img alt="3D contribution graph" src="./profile-3d-contrib/profile-green-animate.svg" width="100%" />
+</picture>
+
+</div>
+
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 🐍 Contribution Snake
 
@@ -78,7 +108,9 @@
 
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 ### 📫 Connect
 
@@ -91,6 +123,8 @@
 
 </div>
 
----
+<div align="center">
+  <img src="assets/divider.svg" width="100%" alt="" />
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:2ea043,100:a371f7&height=120&section=footer" width="100%" />
