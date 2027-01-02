@@ -31,8 +31,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" height="165" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" height="165" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" width="400" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="400" />
 </div>
 
 ### 🐍 Contribution Snake
