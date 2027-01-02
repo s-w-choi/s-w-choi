@@ -1,68 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" role="img" aria-label="Boyd Choi — Founder of Liana Labs, building PRIRO">
-  <defs>
-    <filter id="softglow" x="-60%" y="-60%" width="220%" height="220%">
-      <feGaussianBlur stdDeviation="4"/>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Boyd Choi — Founder of Liana Labs, building PRIRO">
+  <rect width="900" height="240" fill="#f7f4ea"/>
 
-  <rect width="900" height="300" fill="#f7f4ea"/>
+  <path d="M 0 0 H 260 C 244 30, 210 52, 168 58 C 110 66, 56 56, 16 84 C 6 92, 0 100, 0 108 Z" fill="#e7cf9e"/>
+  <path d="M 0 0 H 180 C 168 22, 142 38, 108 43 C 66 49, 28 42, 0 62 Z" fill="#9cb19a"/>
+  <path d="M 900 240 H 620 C 638 210, 676 186, 724 180 C 792 172, 862 186, 900 162 Z" fill="#e0c48e"/>
+  <path d="M 900 240 H 710 C 726 214, 758 196, 798 190 C 848 184, 878 190, 900 176 Z" fill="#8fa78c"/>
 
-  <!-- corner blobs, og-image style -->
-  <path d="M 0 0 H 360 C 338 36, 296 62, 244 68 C 168 77, 88 62, 30 98 C 12 109, 4 118, 0 128 Z" fill="#e7cf9e"/>
-  <path d="M 0 0 H 252 C 236 28, 202 48, 158 55 C 102 63, 44 54, 0 78 Z" fill="#9cb19a"/>
-  <path d="M 900 300 H 540 C 562 264, 604 238, 656 232 C 732 223, 812 238, 868 204 C 886 193, 895 184, 900 174 Z" fill="#e0c48e"/>
-  <path d="M 900 300 H 646 C 664 272, 698 252, 742 246 C 798 239, 854 248, 900 224 Z" fill="#8fa78c"/>
-
-  <!-- liana vine, climbing the left edge -->
-  <g fill="none" stroke="#536f60" stroke-width="2.5" stroke-linecap="round">
-    <path d="M -12 312 C 58 262, 38 212, 78 172 C 108 142, 100 102, 130 72 C 146 56, 160 46, 176 40"/>
-  </g>
-  <g>
-    <g transform="translate(58,258) rotate(-35) scale(0.85)">
-      <path d="M 0 0 C 14 -10, 38 -14, 60 -8 C 56 4, 30 10, 8 6 C 3 4, 0 2, 0 0 Z" fill="#9cb19a"/>
-      <path d="M 5 0 C 22 -2, 40 -5, 52 -7" stroke="#f7f4ea" stroke-width="1.2" fill="none" opacity="0.7"/>
-      <animateTransform attributeName="transform" type="rotate" values="-2 0 0; 2.5 0 0; -2 0 0" dur="8s" repeatCount="indefinite" additive="sum"/>
-    </g>
-    <g transform="translate(44,214) rotate(148) scale(0.8)">
-      <path d="M 0 0 C 14 -10, 38 -14, 60 -8 C 56 4, 30 10, 8 6 C 3 4, 0 2, 0 0 Z" fill="#5f7a63"/>
-      <path d="M 5 0 C 22 -2, 40 -5, 52 -7" stroke="#f7f4ea" stroke-width="1.2" fill="none" opacity="0.6"/>
-      <animateTransform attributeName="transform" type="rotate" values="2 0 0; -2.5 0 0; 2 0 0" dur="9s" repeatCount="indefinite" additive="sum"/>
-    </g>
-    <g transform="translate(94,152) rotate(-18) scale(0.9)">
-      <path d="M 0 0 C 14 -10, 38 -14, 60 -8 C 56 4, 30 10, 8 6 C 3 4, 0 2, 0 0 Z" fill="#5f7a63"/>
-      <path d="M 5 0 C 22 -2, 40 -5, 52 -7" stroke="#f7f4ea" stroke-width="1.2" fill="none" opacity="0.6"/>
-      <animateTransform attributeName="transform" type="rotate" values="-2 0 0; 2 0 0; -2 0 0" dur="7s" repeatCount="indefinite" additive="sum"/>
-    </g>
-    <g transform="translate(118,98) rotate(160) scale(0.75)">
-      <path d="M 0 0 C 14 -10, 38 -14, 60 -8 C 56 4, 30 10, 8 6 C 3 4, 0 2, 0 0 Z" fill="#3d584b"/>
-      <path d="M 5 0 C 22 -2, 40 -5, 52 -7" stroke="#f7f4ea" stroke-width="1.2" fill="none" opacity="0.55"/>
-      <animateTransform attributeName="transform" type="rotate" values="2 0 0; -2 0 0; 2 0 0" dur="8.5s" repeatCount="indefinite" additive="sum"/>
-    </g>
-    <g transform="translate(158,52) rotate(-40) scale(0.7)">
-      <path d="M 0 0 C 14 -10, 38 -14, 60 -8 C 56 4, 30 10, 8 6 C 3 4, 0 2, 0 0 Z" fill="#9cb19a"/>
-      <animateTransform attributeName="transform" type="rotate" values="-2 0 0; 2.5 0 0; -2 0 0" dur="9.5s" repeatCount="indefinite" additive="sum"/>
-    </g>
-  </g>
-  <circle cx="200" cy="34" r="11" fill="#e3c88f">
-    <animate attributeName="opacity" values="0.75;1;0.75" dur="6s" repeatCount="indefinite"/>
-  </circle>
-
-  <!-- title -->
-  <text x="460" y="134" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="62" font-weight="700" letter-spacing="8" fill="#23382e">BOYD CHOI</text>
-  <text x="460" y="172" text-anchor="middle" font-family="ui-sans-serif, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#3a4f42">Founder of Liana Labs · Building PRIRO</text>
-
-  <!-- chips -->
-  <g font-family="ui-sans-serif, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13.5" letter-spacing="2" text-anchor="middle">
-    <rect x="222" y="208" width="112" height="36" rx="18" fill="#fffdf6" stroke="#c9d0c3"/>
-    <text x="278" y="231" fill="#3a4f42">WEBSITES</text>
-    <rect x="348" y="208" width="78" height="36" rx="18" fill="#fffdf6" stroke="#c9d0c3"/>
-    <text x="387" y="231" fill="#3a4f42">APPS</text>
-    <rect x="440" y="208" width="132" height="36" rx="18" fill="#fffdf6" stroke="#c9d0c3"/>
-    <text x="506" y="231" fill="#3a4f42">AUTOMATION</text>
-    <rect x="586" y="208" width="92" height="36" rx="18" fill="#23382e"/>
-    <rect x="586" y="208" width="92" height="36" rx="18" fill="none" stroke="#e3c88f" filter="url(#softglow)">
-      <animate attributeName="opacity" values="0.15;0.6;0.15" dur="5s" repeatCount="indefinite"/>
-    </rect>
-    <text x="632" y="231" fill="#f7f4ea">PRIRO</text>
-  </g>
+  <text x="450" y="132" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="56" font-weight="700" letter-spacing="8" fill="#23382e">BOYD CHOI</text>
+  <text x="450" y="172" text-anchor="middle" font-family="ui-sans-serif, system-ui, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18" fill="#3a4f42">Founder of Liana Labs · Building PRIRO</text>
 </svg>
