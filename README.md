@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg?v=2" width="100%" alt="Boyd Choi — Founder of Liana Labs, building PRIRO" />
+<img src="assets/og-image.webp" width="100%" alt="Boyd Choi — Founder of Liana Labs" />
 
 <a href="https://lianalabs.org"><img src="https://img.shields.io/badge/lianalabs.org-536F60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Liana Labs" /></a>
 <a href="https://priro.art"><img src="https://img.shields.io/badge/priro.art-23382E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PRIRO" /></a>
