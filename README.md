@@ -2,10 +2,10 @@
 
 <img src="assets/banner.svg" width="100%" alt="Boyd Choi — Founder of Liana Labs, building PRIRO" />
 
-<a href="https://lianalabs.org"><img src="https://img.shields.io/badge/lianalabs.org-2EA043?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Liana Labs" /></a>
-<a href="https://priro.art"><img src="https://img.shields.io/badge/priro.art-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PRIRO" /></a>
-<a href="https://www.linkedin.com/in/%EC%84%B1%EC%9B%90-%EC%B5%9C-8610b8231/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:sungwon@maeee.co.kr"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://lianalabs.org"><img src="https://img.shields.io/badge/lianalabs.org-536F60?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Liana Labs" /></a>
+<a href="https://priro.art"><img src="https://img.shields.io/badge/priro.art-23382E?style=for-the-badge&logo=googlechrome&logoColor=white" alt="PRIRO" /></a>
+<a href="https://www.linkedin.com/in/%EC%84%B1%EC%9B%90-%EC%B5%9C-8610b8231/"><img src="https://img.shields.io/badge/LinkedIn-3A4F42?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sungwon@maeee.co.kr"><img src="https://img.shields.io/badge/Email-8B4624?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 </div>
 
@@ -31,8 +31,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9" width="400" />
-  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" width="400" />
+  <img src="https://github-readme-stats-fast.vercel.app/api?username=s-w-choi&show_icons=true&hide_border=true&bg_color=faf8f1&title_color=23382e&icon_color=b8923d&text_color=3a4f42" width="400" />
+  <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=s-w-choi&layout=compact&hide_border=true&bg_color=faf8f1&title_color=23382e&text_color=3a4f42" width="400" />
 </div>
 
 ### 🐍 Contribution Snake
@@ -46,5 +46,3 @@
 </picture>
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:2ea043,100:a371f7&height=100&section=footer" width="100%" />
